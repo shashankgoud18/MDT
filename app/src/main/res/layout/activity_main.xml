@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F7FA">
+
+    <!-- AppBar/Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#1976D2"
+        android:paddingTop="48dp"
+        android:paddingBottom="32dp"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MDT"
+            android:textColor="#FFFFFF"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mobile Diagnostic Tool"
+            android:textColor="#BBDEFB"
+            android:textSize="14sp"
+            android:paddingTop="2dp" />
+    </LinearLayout>
+
+    <!-- Main Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Status Card -->
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:orientation="horizontal"-->
+<!--                android:background="@drawable/card_background"-->
+<!--                android:elevation="2dp"-->
+<!--                android:padding="20dp"-->
+<!--                android:layout_marginBottom="24dp"-->
+<!--                android:gravity="center_vertical"-->
+<!--                android:layout_marginTop="-32dp"-->
+<!--                android:layout_marginStart="4dp"-->
+<!--                android:layout_marginEnd="4dp">-->
+<!--                <TextView-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:text="✓"-->
+<!--                    android:textColor="#388E3C"-->
+<!--                    android:textSize="22sp"-->
+<!--                    android:textStyle="bold"-->
+<!--                    android:paddingEnd="12dp" />-->
+<!--                <LinearLayout-->
+<!--                    android:layout_width="0dp"-->
+<!--                    android:layout_weight="1"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:orientation="vertical">-->
+<!--                    <TextView-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:text="Diagnostics overview"-->
+<!--                        android:textColor="#222F3E"-->
+<!--                        android:textSize="16sp"-->
+<!--                        android:textStyle="bold" />-->
+<!--                    <TextView-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:text="Run the latest checks anytime"-->
+<!--                        android:textColor="#78909C"-->
+<!--                        android:textSize="13sp" />-->
+<!--                </LinearLayout>-->
+<!--            </LinearLayout>-->
+
+            <!-- Main Actions -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Quick Actions"
+                android:textColor="#1976D2"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/card_background"
+                android:elevation="1dp"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp">
+                <Button
+                    android:id="@+id/btn_diagnostics"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Run Diagnostics"
+                    android:textColor="#1976D2"
+                    android:backgroundTint="#E3F2FD"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="10dp" />
+                <Button
+                    android:id="@+id/btn_tests"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Hardware Tests"
+                    android:textColor="#1976D2"
+                    android:backgroundTint="#E3F2FD"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="10dp" />
+                <Button
+                    android:id="@+id/btn_overview"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Device Overview"
+                    android:textColor="#1976D2"
+                    android:backgroundTint="#E3F2FD"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="10dp" />
+                <Button
+                    android:id="@+id/btn_settings"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Settings"
+                    android:textColor="#1976D2"
+                    android:backgroundTint="#E3F2FD"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- About Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/card_background"
+                android:elevation="1dp"
+                android:padding="16dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="About MDT"
+                    android:textColor="#1976D2"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:paddingBottom="2dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Learn more about this app and its features."
+                    android:textColor="#78909C"
+                    android:textSize="13sp"
+                    android:paddingBottom="4dp" />
+                <Button
+                    android:id="@+id/btn_about"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="About"
+                    android:textColor="#1976D2"
+                    android:backgroundTint="#E3F2FD"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Footer -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="v1.0.0"
+                android:textColor="#B0BEC5"
+                android:textSize="11sp"
+                android:gravity="center"
+                android:paddingTop="32dp"
+                android:paddingBottom="8dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

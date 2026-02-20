@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FA">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="0dp">
+
+        <!-- AppBar/Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#1976D2"
+            android:paddingTop="48dp"
+            android:paddingBottom="28dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:gravity="center_vertical">
+            <TextView
+                android:id="@+id/btn_back"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:text="‹"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                android:gravity="center"
+                android:clickable="true"
+                android:focusable="true" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hardware Tests"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:paddingStart="16dp" />
+        </LinearLayout>
+
+        <!-- Main Content -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Info Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/card_background"
+                android:elevation="2dp"
+                android:padding="20dp"
+                android:layout_marginBottom="24dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Test your phone's hardware components."
+                    android:textColor="#1976D2"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:paddingBottom="2dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Select a test below to begin."
+                    android:textColor="#78909C"
+                    android:textSize="13sp"
+                    android:paddingBottom="4dp" />
+            </LinearLayout>
+
+            <!-- Test List -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/card_background"
+                android:elevation="1dp"
+                android:padding="12dp">
+                <Button
+                    android:id="@+id/btn_test_display"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Display Test"
+                    android:textColor="#1976D2"
+                    android:backgroundTint="#E3F2FD"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="10dp" />
+                <Button
+                    android:id="@+id/btn_test_speaker"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Speaker Test"
+                    android:textColor="#1976D2"
+                    android:backgroundTint="#E3F2FD"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="10dp" />
+                <Button
+                    android:id="@+id/btn_test_camera"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Camera Test"
+                    android:textColor="#1976D2"
+                    android:backgroundTint="#E3F2FD"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="10dp" />
+                <Button
+                    android:id="@+id/btn_test_microphone"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Microphone Test"
+                    android:textColor="#1976D2"
+                    android:backgroundTint="#E3F2FD"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="10dp" />
+                <Button
+                    android:id="@+id/btn_test_vibration"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Vibration Test"
+                    android:textColor="#1976D2"
+                    android:backgroundTint="#E3F2FD"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="10dp" />
+                <Button
+                    android:id="@+id/btn_test_sensors"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Sensors Test"
+                    android:textColor="#1976D2"
+                    android:backgroundTint="#E3F2FD"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
